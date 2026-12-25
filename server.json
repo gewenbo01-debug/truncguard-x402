@@ -1,0 +1,16 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.gewenbo01-debug/truncguard-x402",
+  "description": "Catch LLM silent truncation, dropped FASTA/JSONL rows, missing keys & lazy ellipsis edits via x402 & MCP.",
+  "repository": {
+    "url": "https://github.com/gewenbo01-debug/truncguard-x402",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://truncguard.psyverse.fun/mcp"
+    }
+  ]
+}
