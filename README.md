@@ -3,6 +3,8 @@
 Deterministic LLM silent-truncation & data-integrity auditor for **FASTA protein SFT datasets**, **JSONL/JSON/CSV files**, and **AI-edited source code** (`// ... rest unchanged`, deleted tests/functions, silent row shrinkage).
 
 [![Glama MCP](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/truncguard-x402/badge.svg)](https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/truncguard-x402)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gewenbo01-debug-truncguard-x402-a3ef673d/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gewenbo01-debug-truncguard-x402-a3ef673d)
+
 
 ## Links
 
